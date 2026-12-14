@@ -1,0 +1,2 @@
+-keep class com.virtualdroid.domain.model.** { *; }
+-keep class com.virtualdroid.data.local.** { *; }

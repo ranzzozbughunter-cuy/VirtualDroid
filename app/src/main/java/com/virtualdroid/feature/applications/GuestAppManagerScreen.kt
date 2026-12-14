@@ -79,7 +79,7 @@ fun GuestAppManagerScreen(
 
         TabRow(selectedTabIndex = selectedTab) {
             Tab(selected = selectedTab == 0, onClick = { selectedTab = 0 }, text = { Text("Installed (${installedApps.size})") })
-            Tab(selected = selected = selectedTab == 1, onClick = { selectedTab = 1 }, text = { Text("Downloads (${downloadedApks.size})") })
+            Tab(selected = selectedTab == 1, onClick = { selectedTab = 1 }, text = { Text("Downloads (${downloadedApks.size})") })
             Tab(selected = selectedTab == 2, onClick = { selectedTab = 2 }, text = { Text("History") })
         }
 
